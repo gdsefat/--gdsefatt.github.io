@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Md Shehabul Hasan Sefat — Graphic Designer and Future Graphic It Agency Ltd.">
+  <title>Md Shehabul Hasan Sefat | Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#121212;--gold:#d6b36a;--gold2:#f0d79d;--muted:#aaa;--white:#f7f4ed;--line:#2b261c}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--white);font-family:"DM Sans","Noto Sans Bengali",sans-serif;line-height:1.7}
+    body.bn{font-family:"Noto Sans Bengali","DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:#090909eF;border-bottom:1px solid #29241b;backdrop-filter:blur(12px)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:700;letter-spacing:1px;color:var(--gold);font-size:18px}.navlinks{display:flex;gap:24px;align-items:center;font-size:13px;color:#ddd}
+    .navlinks a:hover{color:var(--gold)}.lang{border:1px solid var(--gold);color:var(--gold);background:transparent;padding:8px 13px;border-radius:30px;cursor:pointer}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:90px 0}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700}
+    h1{font:700 clamp(42px,6vw,72px)/1.12 "Playfair Display",serif;margin:20px 0}
+    h1 span{color:var(--gold)}.lead{color:#c3c0b9;max-width:640px;font-size:17px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:12px 22px;border-radius:4px;background:var(--gold);color:#111;font-weight:700;font-size:13px;border:1px solid var(--gold)}
+    .btn.outline{background:transparent;color:var(--gold)}.hero-card{border:1px solid #4a3d25;background:linear-gradient(145deg,#1b1812,#0e0e0e);padding:34px;border-radius:8px;box-shadow:0 25px 70px #000}
+    .monogram{width:110px;height:110px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:700 32px "Playfair Display";margin-bottom:25px}
+    .hero-card h3{font:700 24px "Playfair Display";margin-bottom:8px}.hero-card p{color:var(--muted);font-size:14px}
+    section{padding:88px 0;border-top:1px solid #201d17}.section-head{margin-bottom:38px}.section-head small{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-weight:700}.section-head h2{font:700 clamp(30px,4vw,44px) "Playfair Display";margin-top:8px}
+    .about-grid,.agency-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:var(--panel);border:1px solid #29251d;padding:28px;border-radius:7px}
+    .panel h3{color:var(--gold2);font-size:19px;margin-bottom:14px}.panel p{color:#c3c0b9}.details{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+    .detail{padding:13px;background:#191815;border-radius:4px}.detail b{display:block;color:var(--gold);font-size:11px;text-transform:uppercase;letter-spacing:1px}.detail span{font-size:14px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.skill{border:1px solid #514329;color:#e8d5ad;padding:9px 14px;border-radius:30px;font-size:13px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:linear-gradient(145deg,#171510,#101010);border:1px solid #30291d;padding:25px;border-radius:6px}.service .num{color:var(--gold);font:700 28px "Playfair Display"}.service h3{margin:8px 0;color:var(--gold2)}.service p{font-size:14px;color:var(--muted)}
+    .agency-banner{background:linear-gradient(110deg,#211b10,#111);border:1px solid #554326;padding:42px;border-radius:8px}.agency-banner h3{font:700 30px "Playfair Display";color:var(--gold2);margin-bottom:12px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-list{display:grid;gap:13px}.contact-item{padding:14px;background:#191815;border:1px solid #29251d;border-radius:4px}.contact-item b{color:var(--gold);display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+    footer{padding:30px 0;color:#888;text-align:center;border-top:1px solid #252016;font-size:12px}
+    .bntext{display:none}.bn .entext{display:none}.bn .bntext{display:inline}.bn .bnblock{display:block}.bn .enblock{display:none}.bnblock{display:none}
+    @media(max-width:800px){.navlinks{gap:12px}.navlinks a{display:none}.hero{grid-template-columns:1fr;min-height:auto;padding:70px 0}.hero-card{max-width:500px}.about-grid,.agency-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){nav{height:68px}.brand{font-size:14px}.cards{grid-template-columns:1fr}.details{grid-template-columns:1fr 1fr}.hero{gap:30px}.hero-card{padding:25px}section{padding:65px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">SEFAT<span style="color:#fff">.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#agency">Agency</a><a href="#contact">Contact</a><button class="lang" id="langBtn">বাংলা</button></div>
+</nav></div></header>
+<main>
+  <div class="wrap"><section class="hero" id="home" style="border:0">
+    <div>
+      <div class="eyebrow"><span class="entext">Personal Portfolio & Creative Agency</span><span class="bntext">ব্যক্তিগত পোর্টফোলিও ও ক্রিয়েটিভ এজেন্সি</span></div>
+      <h1><span class="entext">Md Shehabul Hasan</span><span class="bntext">মোঃ শিহাবুল হাসান</span><br><span class="entext">Sefat</span><span class="bntext">সিফাত</span></h1>
+      <p class="lead entext">Graphic Designer | Creative Professional | Founder of Future Graphic It Agency Ltd. I help brands communicate through thoughtful, professional visual design.</p>
+      <p class="lead bntext">গ্রাফিক ডিজাইনার | ক্রিয়েটিভ প্রফেশনাল | Future Graphic It Agency Ltd.-এর প্রতিষ্ঠাতা। পরিকল্পিত ও পেশাদার ডিজাইনের মাধ্যমে ব্র্যান্ডের পরিচিতি তুলে ধরাই আমার লক্ষ্য।</p>
+      <div class="actions"><a class="btn" href="#contact"><span class="entext">Get in Touch</span><span class="bntext">যোগাযোগ করুন</span></a><a class="btn outline" href="#agency"><span class="entext">Explore Agency</span><span class="bntext">প্রতিষ্ঠান সম্পর্কে</span></a></div>
+    </div>
+    <div class="hero-card"><div class="monogram">SHS</div><h3>Md Shehabul Hasan Sefat</h3><p class="entext">Graphic Designer · Jamalpur, Bangladesh</p><p class="bntext">গ্রাফিক ডিজাইনার · জামালপুর, বাংলাদেশ</p><div style="height:1px;background:#4a3d25;margin:22px 0"></div><p class="entext">Creative ideas. Clear communication. Professional design.</p><p class="bntext">সৃজনশীল ভাবনা। স্পষ্ট যোগাযোগ। পেশাদার ডিজাইন।</p></div>
+  </section></div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><small>01 / <span class="entext">Personal Profile</span><span class="bntext">ব্যক্তিগত পরিচিতি</span></small><h2><span class="entext">About Me</span><span class="bntext">আমার সম্পর্কে</span></h2></div>
+    <div class="about-grid">
+      <div class="panel"><h3><span class="entext">Who I Am</span><span class="bntext">আমি কে</span></h3>
+        <p class="entext">I am Md Shehabul Hasan Sefat, a graphic designer based in Jamalpur, Bangladesh. I have around three years of graphic design experience and practical experience in office applications, documentation and sales. I enjoy creating clean, effective designs for businesses and individuals.</p>
+        <p class="bntext">আমি মোঃ শিহাবুল হাসান সিফাত। জামালপুর, বাংলাদেশে অবস্থান করছি। প্রায় ৩ বছরের গ্রাফিক ডিজাইন অভিজ্ঞতার পাশাপাশি অফিস অ্যাপ্লিকেশন, ডকুমেন্টেশন ও সেলস-সংক্রান্ত কাজের বাস্তব অভিজ্ঞতা রয়েছে। ব্যক্তি ও প্রতিষ্ঠানের জন্য পরিচ্ছন্ন এবং কার্যকর ডিজাইন তৈরি করতে ভালোবাসি।</p>
+      </div>
+      <div class="panel"><h3><span class="entext">Personal Details</span><span class="bntext">ব্যক্তিগত তথ্য</span></h3>
+        <div class="details">
+          <div class="detail"><b>Name</b><span>Md Shehabul Hasan Sefat</span></div>
+          <div class="detail"><b>Location</b><span>Jamalpur, Bangladesh</span></div>
+          <div class="detail"><b>Profession</b><span class="entext">Graphic Designer</span><span class="bntext">গ্রাফিক ডিজাইনার</span></div>
+          <div class="detail"><b>Current Role</b><span>Sales Officer, AKIJ Electricals</span></div>
+          <div class="detail"><b>Education</b><span class="entext">Degree 1st Year</span><span class="bntext">ডিগ্রি ১ম বর্ষ</span></div>
+          <div class="detail"><b>Experience</b><span class="entext">3 Years in Graphic Design</span><span class="bntext">গ্রাফিক ডিজাইনে ৩ বছর</span></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><small>02 / Expertise</small><h2><span class="entext">Skills & Services</span><span class="bntext">দক্ষতা ও সেবা</span></h2></div>
+    <div class="panel"><h3><span class="entext">Software & Professional Skills</span><span class="bntext">সফটওয়্যার ও পেশাগত দক্ষতা</span></h3><div class="skills">
+      <span class="skill">Adobe Photoshop</span><span class="skill">Adobe Illustrator</span><span class="skill">CorelDRAW</span><span class="skill">MS Word</span><span class="skill">MS Excel</span><span class="skill">PowerPoint</span><span class="skill">Data Entry</span><span class="skill">Documentation</span><span class="skill">Bangla & English Typing</span><span class="skill">Office Management</span>
+    </div></div>
+    <div class="cards" style="margin-top:20px">
+      <div class="service"><div class="num">01</div><h3>Social Media Design</h3><p>Professional posts, covers and promotional graphics for digital platforms.</p></div>
+      <div class="service"><div class="num">02</div><h3>Brand Identity</h3><p>Logo concepts, business cards and consistent visual identity materials.</p></div>
+      <div class="service"><div class="num">03</div><h3>Print & Marketing</h3><p>Banners, flyers, menus, product promotions and business materials.</p></div>
+    </div>
+  </div></section>
+
+  <section id="agency"><div class="wrap">
+    <div class="section-head"><small>03 / Our Institution</small><h2><span class="entext">Future Graphic It Agency Ltd.</span><span class="bntext">ফিউচার গ্রাফিক আইটি এজেন্সি লিমিটেড</span></h2></div>
+    <div class="agency-banner"><h3>Future Graphic It Agency Ltd.</h3>
+      <p class="entext">A creative graphic design institution and agency focused on helping individuals, entrepreneurs and businesses build a strong visual presence. We aim to deliver thoughtful design, reliable service and practical creative solutions.</p>
+      <p class="bntext">এটি একটি গ্রাফিক ডিজাইন প্রতিষ্ঠান ও ক্রিয়েটিভ এজেন্সি। ব্যক্তি, উদ্যোক্তা এবং ব্যবসা প্রতিষ্ঠানের জন্য আকর্ষণীয় ভিজ্যুয়াল পরিচিতি তৈরি ও মানসম্মত ডিজাইন সেবা দেওয়াই আমাদের লক্ষ্য।</p>
+    </div>
+    <div class="agency-grid" style="margin-top:20px">
+      <div class="panel"><h3><span class="entext">What We Do</span><span class="bntext">আমাদের সেবাসমূহ</span></h3><p>Logo & Brand Design · Social Media Design · Banner & Poster · Business Card · Menu Design · Product Promotion · Creative Print Design</p></div>
+      <div class="panel"><h3><span class="entext">Our Vision</span><span class="bntext">আমাদের লক্ষ্য</span></h3><p class="entext">To make professional graphic design accessible and help brands grow with creative, consistent visual communication.</p><p class="bntext">পেশাদার গ্রাফিক ডিজাইন সহজলভ্য করা এবং সৃজনশীল ও ধারাবাহিক ভিজ্যুয়াল যোগাযোগের মাধ্যমে ব্র্যান্ডকে এগিয়ে নেওয়া।</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><small>04 / Contact</small><h2><span class="entext">Let's Work Together</span><span class="bntext">চলুন একসাথে কাজ করি</span></h2></div>
+    <div class="contact-grid">
+      <div class="panel"><h3><span class="entext">Contact Information</span><span class="bntext">যোগাযোগের তথ্য</span></h3><div class="contact-list">
+        <div class="contact-item"><b>Email</b><a href="mailto:sefat.online.bd@gmail.com">sefat.online.bd@gmail.com</a></div>
+        <div class="contact-item"><b>Phone / WhatsApp</b><a href="https://wa.me/8801878472217" target="_blank" rel="noopener">+880 1878-472217</a></div>
+        <div class="contact-item"><b>Location</b><span>Jamalpur, Bangladesh</span></div>
+        <div class="contact-item"><b>Portfolio</b><a href="https://sites.google.com/view/gdsefat/home" target="_blank" rel="noopener">View Portfolio Website ↗</a></div>
+      </div></div>
+      <div class="panel"><h3><span class="entext">Find Me Online</span><span class="bntext">সামাজিক যোগাযোগমাধ্যম</span></h3><div class="contact-list">
+        <div class="contact-item"><b>Facebook</b><a href="https://facebook.com/gdsefat" target="_blank" rel="noopener">facebook.com/gdsefat ↗</a></div>
+        <div class="contact-item"><b>Behance</b><a href="https://behance.net/gdsefat" target="_blank" rel="noopener">behance.net/gdsefat ↗</a></div>
+        <div class="contact-item"><b>LinkedIn</b><a href="https://linkedin.com/in/gdsefat" target="_blank" rel="noopener">linkedin.com/in/gdsefat ↗</a></div>
+        <div class="contact-item"><b>X / Twitter</b><a href="https://x.com/gdsefat" target="_blank" rel="noopener">x.com/gdsefat ↗</a></div>
+      </div></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Md Shehabul Hasan Sefat · Future Graphic It Agency Ltd. · All Rights Reserved</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const btn=document.getElementById('langBtn');
+  btn.addEventListener('click',()=>{document.body.classList.toggle('bn');btn.textContent=document.body.classList.contains('bn')?'English':'বাংলা';document.documentElement.lang=document.body.classList.contains('bn')?'bn':'en';});
+</script>
+</body>
+</html>
